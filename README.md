@@ -59,6 +59,7 @@ This repository reflects my journey in improving problem-solving skills and prep
 | [2833-furthest-point-from-origin](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/2833-furthest-point-from-origin/) | Easy |
 | [2904-shortest-and-lexicographically-smallest-beautiful-string](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/2904-shortest-and-lexicographically-smallest-beautiful-string/) | Medium |
 | [2914-minimum-number-of-changes-to-make-binary-string-beautiful](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/2914-minimum-number-of-changes-to-make-binary-string-beautiful/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/3838-weighted-word-mapping/) | Easy |
 ## Math
 | Problem Name | Difficulty |
@@ -114,6 +115,7 @@ This repository reflects my journey in improving problem-solving skills and prep
 | ------- | ------- |
 | [1929-concatenation-of-array](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/1929-concatenation-of-array/) | Easy |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/2243-calculate-digit-sum-of-a-string/) | Easy |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 | [3838-weighted-word-mapping](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/3838-weighted-word-mapping/) | Easy |
 | [3867-sum-of-gcd-of-formed-pairs](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/3867-sum-of-gcd-of-formed-pairs/) | Medium |
 ## Depth-First Search
@@ -155,6 +157,7 @@ This repository reflects my journey in improving problem-solving skills and prep
 | [0150-evaluate-reverse-polish-notation](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/0150-evaluate-reverse-polish-notation/) | Medium |
 | [0155-min-stack](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/0155-min-stack/) | Medium |
 | [2130-maximum-twin-sum-of-a-linked-list](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/2130-maximum-twin-sum-of-a-linked-list/) | Medium |
+| [3561-resulting-string-after-adjacent-removals](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/3561-resulting-string-after-adjacent-removals/) | Medium |
 ## Hash Table
 | Problem Name | Difficulty |
 | ------- | ------- |
