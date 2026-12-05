@@ -4,7 +4,6 @@ public:
         string m = s;
         vector<int> prev(s.size(), -1);
         f(0, 1, m, prev);
-        cout<<m<<endl;
         string res = "";
         for(char& c : m) if(c != '0') res += c;
         return res;
