@@ -1,29 +1,21 @@
 class Solution {
 public:
     string resultingString(string s) {
-        int i = 0, j = 1, n = s.size();
-        vector<int> prev(n, -1);
-        while(j < n)
+        int n = s.size();
+        stack<char> st;
+        for(char& c : s)
         {
-            if(i < 0)
-            {
-                prev[j] = -1;
-                i = j, j = j + 1;
-            }
-            else if(abs(s[i] - s[j]) == 1 || abs(s[i] - s[j]) == 25)
-            {
-                s[i] = s[j] = '0';
-                i = prev[i];
-                j++;
-            }
+            if(st.empty())st.push(c);
             else
             {
-                prev[j] = i;
-                i = j, j++;
+                char sc = st.top();
+                if(abs(c - sc) == 1 || abs(c - sc) == 25) st.pop();
+                else st.push(c);
             }
         }
         string res = "";
-        for(char& c : s) if(c != '0') res += c;
+        while(!st.empty())res += st.top(), st.pop();
+        reverse(res.begin(), res.end());
         return res;
     }
 };
