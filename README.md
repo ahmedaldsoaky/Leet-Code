@@ -263,4 +263,8 @@ This repository reflects my journey in improving problem-solving skills and prep
 | Problem Name | Difficulty |
 | ------- | ------- |
 | [0690-employee-importance](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/0690-employee-importance/) | Medium |
+## Graph Theory
+| Problem Name | Difficulty |
+| ------- | ------- |
+| [1791-find-center-of-star-graph](https://github.com/ahmedaldsoaky/Leet-Code/tree/main/1791-find-center-of-star-graph/) | Easy |
 <!---LeetCode Topics End-->
